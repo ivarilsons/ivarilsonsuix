@@ -1,0 +1,354 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+body{
+    font-family: "Roboto Condensed", serif;
+}
+header{
+    background-color: white;
+    z-index: 10;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 200px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+
+}
+ul{
+    display: flex;
+    justify-content: flex-end;
+    gap: 30PX;
+    
+}
+
+ul li{
+    list-style-type: none;
+    padding-top: 10px;
+}
+
+ul li a{
+    text-decoration: none;
+    color:#FF6F00;
+}
+.logo{
+    color: rgb(0, 140, 255);
+    text-transform: uppercase;
+    text-decoration: none;
+    font-weight:bold;
+    font-size: 1.5em;
+    display: flex;
+    justify-content:flex-start;
+    gap: 30px;
+}
+.navigation a{
+    color: #FF6F00;
+}
+.navigation a:hover{
+    color:black ;
+}
+section{
+    padding: 100px 200px;
+}
+.main{
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    background: url(../images/3.jpeg) no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment:fixed; 
+}
+.main h2{
+    color:#D7263D;
+    font-size: 1.4em;
+    font-weight: 500;
+}
+.main h2 span{
+    display: inline-block;
+    margin-top: 10px;
+    color: rgb(255, 98, 0);
+    font-size: 2em;
+    font-weight: 600;
+}
+.main h3{
+    color: #EAEAEA;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-top: 10px;
+    margin-bottom: 30px;
+
+}
+.main-btn{
+    border: 1px solid black;
+    border-radius: 5px;
+    background-color:#FF6F00;
+    padding: 10px;
+    color: black;
+    text-decoration: none;
+    display: inline-block;
+    padding: 0.9375em 2.1875em;
+    letter-spacing: 1px;
+    border-radius: 8px;
+    margin-bottom: 40px;
+    transition: transform ease 0.7s;
+}
+.main-btn:hover{
+    background-color: #D7263D;
+    transform: scale(1.1);
+    color: white;
+    border-radius: 10px;
+}
+.social-icons a{
+    color: white;
+    font-size: 1.7em;
+    padding-right: 30px;
+    
+
+}
+ul li{
+    border-radius: 10px;
+    padding-bottom:20px;
+    
+}
+ul li a{
+    color: orange;
+}
+.social-icons{
+    padding: auto;
+}
+.social-icons a:hover{
+    color: orange;
+}
+.title{
+    display: flex;
+    justify-content: center;
+    color: blue;
+    font-size: 2.2em;
+    font-weight: bold;
+    margin-bottom:30px;
+}
+.content{
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    
+
+}
+
+.card{
+    background-color: white;
+    width:21.25em;
+    box-shadow: 0 5px 25px rgba(1,1,1,0.15) ;
+    border-radius: 10px;
+    padding: 25px;
+    margin: 15px;
+    transition: transform ease 0.7s;
+}
+.card:hover{
+    transform: scale(1.1);
+}
+.icon{
+    color: rgb(0, 0, 0);
+    font-size: 8em;
+    text-align: center;
+}
+.info{
+    text-align: center;
+}
+.info h3{
+    color: blue;
+    font-size: 1.2em;
+    font-weight: 700;
+    margin: 10px;
+}
+.projects{
+    background-color: black;
+}
+.projects .content{
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+.project-card{
+    background-color: white;
+    border: 1px solid white;
+    min-height: 14em;
+    width:23em;
+    overflow: hidden;
+    border-radius: 10px;
+    margin: 20px;
+    transition: transform ease 0.7s;
+}
+.project-card:hover{
+    transform: scale(1.1);
+}
+.project-card:hover .project-img{
+    opacity: 0.9;
+}
+.project-img img{
+    width: 100%;
+}
+.project-info{
+    padding: 1em;
+}
+.project-category{
+    font-size:0.8em;
+    color: black;
+}
+.project-title{
+    display: flex;
+    justify-content: space-between;
+    text-transform: uppercase;
+    font-weight: 700;
+    margin-top: 10px;
+}
+.more-details{
+    text-decoration: none;
+    color: blue;
+}
+.more-details:hover{
+    color: aqua;
+}
+.contact .icon{
+    font-size: 4.5em;
+}
+.contact .info h3{
+    color: black;
+}
+.contact .info p{
+    font-size: 1.5em;
+}
+.footer{
+    background-color: black;
+    color: white;
+    padding: 2em;
+    display: flex;
+    justify-content:space-between;
+
+}
+.footer-title{
+    font-size: 1.3em;
+    font-weight: 600;
+}
+.footer-title span{
+    color: blue;
+}
+.autoshow{
+   animation:autoShowAnimation 1s ease-in-out both;
+   animation-timeline:view(40% 30%);
+}
+@keyframes autoShowAnimation{
+  from{
+  opacity:0;
+  transform:translateY(200px) scale(0.3);
+  }
+  to{
+  opacity:1;
+  transform:translateY(0) scale(1);
+  }
+}
+.autoshow1{
+   animation:autoShowAnimation 2s ease-in-out both;
+   animation-timeline:view(40% 30%);
+}
+@keyframes autoShowAnimation{
+  from{
+  opacity:0;
+  transform:translateY(200px) scale(0.3);
+  }
+  to{
+  opacity:1;
+  transform:translateY(0) scale(1);
+  }
+}
+.autoshow2{
+   animation:autoShowAnimation 2.5s ease-in-out both;
+   animation-timeline:view(40% 30%);
+}
+@keyframes autoShowAnimation{
+  from{
+  opacity:0;
+  transform:translateY(200px) scale(0.3);
+  }
+  to{
+  opacity:1;
+  transform:translateY(0) scale(1);
+  }
+}
+.autoshow3{
+   animation:autoShowAnimation 2s ease-in-out both;
+   animation-timeline:view(40% 30%);
+}
+@keyframes autoShowAnimation{
+  from{
+  opacity:0;
+  transform:translatex(200px) scale(0.3);
+  }
+  to{
+  opacity:1;
+  transform:translatex(0) scale(1);
+  }
+}
+.grid{
+    text-align: center;
+    font-size: 5em;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+}
+.autoBlur{
+animation:autoBlurAnimation both linear 1s;
+animation-timeline:view(50% auto);
+}
+@keyframes autoBlurAnimation{
+    0%{
+    filter:blur(40px);
+    }
+    45%,55%{
+      filter:blur(20px);
+    }
+    100%{
+      filter:blur(0px)
+    }
+}
+.autoBlur.show {
+            opacity: 1;
+            filter: blur(0px);
+        }
+        .typewriter {
+            display: flex;
+        
+        }
+
+        .typewriter p {
+            font-family: monospace;
+            font-size: 1.5rem;
+            white-space: nowrap;
+            border-right: 3px solid black;
+            display: inline-block; 
+            overflow: hidden; 
+            width: 0;
+            animation: typing 4s steps(65) forwards, blink 1s step-end infinite;
+        }
+
+        @keyframes typing { 
+            from {
+                width: 0;
+            }
+            to {
+                width: 100%;
+            }
+        }
+
+        @keyframes blink {
+            50% {
+                border-color: transparent;
+            }
+        }
